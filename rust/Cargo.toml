@@ -9,7 +9,7 @@ edition = "2021"
 crate-type = ["cdylib", "staticlib"]
 
 [dependencies]
-rand = "0.8.4"
+rand = "0.9.3"
 rand_hc = "0.3.2"
 byteorder = { version = "1.4.3", default-features = false }
 secp256k1-sys = { version = "0.4.1", features=["recovery"], git = "https://github.com/steel97/rust-secp256k1", rev = "d00182a98ce4da0106982ee1676d49af7d590c8c" }
